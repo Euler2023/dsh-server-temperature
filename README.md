@@ -2,6 +2,8 @@
 
 在 DSH Web 页面右侧实时显示服务器传感器温度，并绘制最近 5 分钟的滚动曲线。数据和图表都留在本机，不访问任何外部服务。
 
+仓库：[Euler2023/dsh-server-temperature](https://github.com/Euler2023/dsh-server-temperature)
+
 ## 功能
 
 - 每 2 秒读取一次 Linux 的 `/sys/class/hwmon` 与 `/sys/class/thermal`。
@@ -30,25 +32,15 @@
 
 ## 安装
 
-从 GitHub 安装：在 DSH 的 **Plugins** 页面点击 **Add plugin**，填入：
+在 DSH 的 **Plugins** 页面点击 **Add plugin**，填入 GitHub 地址：
 
 ```text
-github:Euler2023/dsh-server-temperature
+github:Euler2023/dsh-server-temperature#main
 ```
 
-或者在命令行中：
+安装完成后，确认 **Plugins** 列表里的 `服务器温度` 已启用。
 
-```sh
-dsh plugin --profile web add github:Euler2023/dsh-server-temperature
-```
-
-也可以选择本目录安装，或在 clone 后执行：
-
-```sh
-dsh plugin --profile web add /path/to/dsh-server-temperature
-```
-
-安装后打开 Web 页面，右侧应出现温度卡片；在 **Plugins** 页面可以确认 `服务器温度` 这一行已启用。
+如果是从本地目录安装，把上一步换成该目录的绝对路径即可。打开 Web 页面后，右侧应出现温度卡片；在 **Plugins** 页面可以确认 `服务器温度` 这一行已启用。
 
 ## 配置
 
