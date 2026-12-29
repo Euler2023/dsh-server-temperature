@@ -4,6 +4,8 @@
 
 仓库：[Euler2023/dsh-server-temperature](https://github.com/Euler2023/dsh-server-temperature)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 ## 功能
 
 - 每 2 秒读取一次 Linux 的 `/sys/class/hwmon` 与 `/sys/class/thermal`。
@@ -48,4 +50,10 @@ github:Euler2023/dsh-server-temperature#main
 
 ## 许可证
 
-MIT，见 [LICENSE](LICENSE)。
+本项目采用 [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc)。
+
+- SPDX：`LicenseRef-MITNC-1.1`
+- 这是 source-available 许可，不是 OSI 认可的开源许可。
+- 完整条款见 [LICENSE](LICENSE)。
+
+许可证正文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc) 的 `v1.1` 版本，仅将版权人替换为本项目作者。
