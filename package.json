@@ -1,0 +1,54 @@
+{
+  "name": "dsh-server-temperature",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shows live server sensor temperatures and a rolling chart in a compact card at the right edge of the DSH Web page.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "temperature",
+    "monitor",
+    "chart"
+  ],
+  "license": "MIT",
+  "author": "Euler2023",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Euler2023/dsh-server-temperature.git"
+  },
+  "homepage": "https://github.com/Euler2023/dsh-server-temperature#readme",
+  "bugs": {
+    "url": "https://github.com/Euler2023/dsh-server-temperature/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets/icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

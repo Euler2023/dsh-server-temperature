@@ -1,0 +1,7 @@
+# dsh-server-temperature — bundle patch
+#
+# The Host row samples Linux hwmon/thermal-zone sensors and serves one
+# authenticated route for the browser half. No configuration is required.
+- insert:
+    - id: dsh-server-temperature
+      name: dsh-server-temperature

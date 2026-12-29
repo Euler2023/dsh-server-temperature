@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Server temperature">
+  <path d="M16 4.5c-2.5 0-4.5 2-4.5 4.5v10.4a7.2 7.2 0 1 0 9 0V9c0-2.5-2-4.5-4.5-4.5Z" fill="none" stroke="#4a5878" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M16 12.5v14.1" fill="none" stroke="#e39a2d" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="16" cy="26.6" r="3.1" fill="#e39a2d"/>
+  <path d="M25 24.2l2.4-2.4 1.9 1.4 2.8-3.4" fill="none" stroke="#3f7cf6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32.1" cy="19.8" r="1.4" fill="#3f7cf6"/>
+</svg>

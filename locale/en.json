@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Server temperature",
+    "description": "Shows the server's live temperature in a compact card near the upper-right edge of the Web page, with a rolling five-minute curve refreshed every two seconds. The card prefers CPU or ACPI sensors; if the primary sensor is not the hottest, a footer names the hottest sensor and its reading. Click its chevron to collapse it to a narrow temperature tile, then click the tile to expand it again. On windows narrower than 1500px or shorter than 760px it starts collapsed. Readings come from Linux hwmon and thermal-zone files on the Host, with no external service. The card floats over the page edge rather than reserving layout width; in its default state it keeps the bottom chat composer and the Inspector close control clear, though it can overlap an open right sidebar. Turning the plugin off removes the card and its local route."
+  }
+}
